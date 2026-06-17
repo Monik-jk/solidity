@@ -23,7 +23,7 @@ contract Struct{
         uint256 price;
     }
 
-    Product[] public productList= [ "cake", 150];
+    Product[] public productList;
     function addproduct(string memory _name, uint256 _price) public{
         productList.push(Product(_name,_price));
     }
