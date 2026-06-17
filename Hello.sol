@@ -3,5 +3,5 @@
 pragma solidity >=0.7.0 <0.9.0;
 
 contract Hello {
-string public message = "Hello! Solidity";
+string public message = "Hello! Solidity 2026!";
 }
